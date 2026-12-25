@@ -1,0 +1,5 @@
+## preliminary Findings
+Daily S&P 500 log returns from 2000 through 2024 show substantial excess kurtosis (10.3962), indicating heavier tails than a gaussian distributio. the sample skewness is -0.3860, suggesting a moderately longer left tail.
+the fitted student-t distribution has 2.65 degrees of freedom. in the observed samplr, returns below -3% occurred on 101 of 6,288 trading  days (1.6062%), compared with 0.6745% predicted by guassian model and 1.4568% predicted by the student-t model.
+Returns below -5% occurred on 22 of 6,288 trading days (0.3499%).the Gaussian model predicted 0.0020%, while the student-t model predicted 0.4195%.
+these in sample results suggest that the guassian model suntantially underesimates the frequency of large negative daily returns.the student-t fit is closer to empirical probabilities at these threshols, although it does not match them exactly. this is a desciptive comparsion, not an out-of-sample forecast.
